@@ -6,17 +6,17 @@ Welcome to the PvPToggle wiki!
 /tpvp `<player>` | pvp.switch | Toggles `<player>`'s pvp. |
 /fpvp `<player>` |  pvp.force | Toggles `<player>`'s pvp between `forced` and `normal`. |
 ||| Will be disabled on reconnect. |
-/fpvp `[*\|all]` | pvp.force | Enables forced pvp global. |
+/fpvp `[*|all]` | pvp.force | Enables forced pvp global. |
 ||| Can not be disabled via reconnecting. |
-/fpvp `[*off\|alloff]` |  pvp.force | Disables forced pvp global. |
+/fpvp `[*off|alloff]` |  pvp.force | Disables forced pvp global. |
 | /team `<color>` | *none* | Changes teamcolor like clicking on the colored shields. |
 | /tteam `<player>` `<color>` | pvp.teamswitch | Changes `<player>`'s team to `<color>`. |
 | /fteam `<player>` | pvp.teamforce | Toggles if `<player>` can change his team. |
 ||| Will be disabled on reconnect. |
-| /fteam `[*\|all]` | pvp.teamforce | Noone can change team. |
+| /fteam `[*|all]` | pvp.teamforce | Noone can change team. |
 ||| Can not be disabled via reconnecting. |
 ||| If ssc is not enabled connecting players will always be white. |
-| /fteam `[*off\|alloff]` |  pvp.force | Teams can be changed again. |
+| /fteam `[*off|alloff]` |  pvp.force | Teams can be changed again. |
 
 | Config Option | Comment |
 | --- | --- |
