@@ -24,6 +24,5 @@ Welcome to the PvPToggle wiki!
 || Can not be disabled via reconnecting. |
 | antiPvPRegions | Regions where PvP is turned off for all players. |
 | autoForceTeams | Server is in `/fteam *` mode by default. |
-| saveTeamsToDB | If ssc is enabled everyone gets his team from last disconnect. |
-|| This adds a new table to the database, so playerdata is not altered in any way. |
+| autoForcePvP | Server is in `/fpvp *` mode by default. |
 
