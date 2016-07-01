@@ -18,13 +18,14 @@ Welcome to the PvPToggle wiki!
 ||| If ssc is not enabled connecting players will always be white. |
 | /fteam `[*off|alloff]` |  pvp.force | Teams can be changed again. |
 
+
 | Config Option | Value | Comment |
 | --- | --- | --- |
 | ForcePvPOnBloodMoon | `true|false` | Forces all player's PvP to be enabled during blood moons. |
 || Can not be disabled via reconnecting. |
 | EnableGemMechanics | `true|false` | Forces PvP if a player carries a Large Gem and disables all anti pvp regions |
 ||| Also Gems can't be trashed. |
-| announceGemPickup | | Announces who took, dropped or hides a Gem in his piggybank and safe.
-| antiPvPRegions | `["region1", "region2"]` | Regions where PvP is turned off for all players. |
-| autoForceTeams | Server is in `/fteam *` mode by default. |
-| autoForcePvP | Server is in `/fpvp *` mode by default. |
+| announceGemPickup | `true|false` | Announces who took, dropped or hides a Gem in his piggybank and safe.
+| antiPvPRegions | `["region1", "region2", "regionX"]` | Regions where PvP is turned off for all players. |
+| autoForceTeams | `true|false` | Server is in `/fteam *` mode by default. |
+| autoForcePvP | `true|false` | Server is in `/fpvp *` mode by default. |
