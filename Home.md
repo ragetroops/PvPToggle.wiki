@@ -22,7 +22,7 @@ Welcome to the PvPToggle wiki!
 | Config Option | Value | Comment |
 | --- | --- | --- |
 | ForcePvPOnBloodMoon | `true|false` | Forces all player's PvP to be enabled during blood moons. |
-|| Can not be disabled via reconnecting. |
+||| Can not be disabled via reconnecting. |
 | EnableGemMechanics | `true|false` | Forces PvP if a player carries a Large Gem and disables all anti pvp regions |
 ||| Also Gems can't be trashed. |
 | announceGemPickup | `true|false` | Announces who took, dropped or hides a Gem in his piggybank and safe.
